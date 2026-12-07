@@ -17,6 +17,7 @@
 //file-folder
 #define $EXT flac
 #define $DIR Data
+#define $SDIR Samples/Grand Piano
 
 
 //////////////////////////////////////////////////////////
