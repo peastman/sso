@@ -364,7 +364,7 @@ hikey=e6
 pitch_keycenter=e6
 offset=3684
 tune=-2
-volume-1
+volume=-1
 
 <region>
 sample=../Samples/Violin 2/violin_tremolo_F5.wav
@@ -375,7 +375,7 @@ hikey=f6
 pitch_keycenter=f6
 offset=5738
 tune=-6
-volume-2
+volume=-2
 
 <region>
 sample=../Samples/Violin 2/violin_tremolo_F#5.wav
